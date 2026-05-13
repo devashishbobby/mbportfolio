@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mishnan Basheer — Web Developer</title>
+  <meta name="description" content="Mishnan Basheer builds dynamic websites that turn visitors into customers, blending clean code and design to drive real business results." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bodoni+Moda:opsz,wght@6..96,800&family=Inter:wght@400;500;700;800&family=Oswald:wght@700&family=Playfair+Display:wght@700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-outer">
+    <div class="page-card">
+
+      <!-- ==================== Navigation ==================== -->
+      <header class="nav-wrapper">
+        <nav class="nav" aria-label="Main navigation">
+          <div class="nav-brand" aria-label="Mishnan Basheer">MB</div>
+          <button class="nav-hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#work" class="nav-link">Work</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <!-- TODO: replace href with actual contact page or email URL -->
+            <a href="#contact" class="nav-cta">Get in touch</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+
+        <!-- ==================== Hero ==================== -->
+        <section class="hero fade-in" aria-label="Introduction">
+          <div class="hero-inner">
+
+            <div class="hero-left">
+              <div class="hero-name-box">
+                <h1 class="hero-name">
+                  <span class="hero-line">Mishnan</span>
+                  <span class="hero-line">Basheer</span>
+                </h1>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <p class="hero-role">Web Developer</p>
+              <p class="hero-desc" aria-label="Fast. Sharp. Effective.">
+                <span class="wrd">Fast.</span>
+                <span class="wrd">Sharp.</span>
+                <span class="wrd">Effective.</span>
+              </p>
+              <div class="hero-availability">
+                <span class="hero-dot" aria-hidden="true"></span>
+                <span>Available for new projects</span>
+              </div>
+              <a href="#work" class="hero-cta">View Work ↓</a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ==================== Typing Band ==================== -->
+        <div class="typing-band" aria-live="polite" aria-label="Types of websites we build">
+          <p class="typing-text">
+            We build&nbsp;<span id="typing-target" class="typing-target"></span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- ==================== Intro + Stats ==================== -->
+        <section class="intro-stats fade-in" id="about" aria-label="About us">
+          <div class="intro-col">
+            <p class="intro-statement">
+              <strong>As a team, we build dynamic websites</strong><span class="intro-muted"> that turn visitors into customers, blending clean code and design to drive real business results.</span>
+            </p>
+          </div>
+          <div class="stats-col">
+            <p class="section-label">About Us</p>
+            <div class="stats-grid" aria-label="Key statistics">
+              <div class="stat-cell">
+                <span class="stat-number" data-target="40" data-suffix="+">40+</span>
+                <span class="stat-label">Projects Delivered</span>
+              </div>
+              <div class="stat-cell">
+                <span class="stat-number" data-target="3" data-suffix="×">3×</span>
+                <span class="stat-label">Avg. Conversion Lift</span>
+              </div>
+              <div class="stat-cell">
+                <span class="stat-number" data-target="100" data-suffix="%">100%</span>
+                <span class="stat-label">Client Satisfaction</span>
+              </div>
+              <div class="stat-cell">
+                <span class="stat-number" data-target="5" data-suffix="+">5+</span>
+                <span class="stat-label">Years Building</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- ==================== Work / Projects ==================== -->
+        <section class="section projects-section" id="work" aria-label="Selected work">
+          <p class="section-label">Work</p>
+          <h2 class="section-heading fade-in">Selected projects</h2>
+          <div class="projects-grid">
+
+            <a
+              href="https://sevenhillstaxconsultant.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-card fade-in"
+              aria-label="Seven Hills Tax Consultant — visit site, opens in new tab"
+            >
+              <div class="project-image">
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-overlay-text">Visit site →</span>
+                </div>
+              </div>
+              <h3 class="project-title">Seven Hills Tax Consultant</h3>
+              <p class="project-desc">Tax consultancy site with service catalog and client inquiry flow.</p>
+            </a>
+
+            <!-- TODO: Replace href="#" with actual project URL and add target="_blank" rel="noopener noreferrer" -->
+            <a
+              href="#"
+              class="project-card fade-in"
+              aria-label="Project Two"
+            >
+              <div class="project-image">
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-overlay-text">Visit site →</span>
+                </div>
+              </div>
+              <h3 class="project-title">Project Two</h3>
+              <p class="project-desc">Placeholder description — replace with project copy.</p>
+            </a>
+
+            <!-- TODO: Replace href="#" with actual project URL and add target="_blank" rel="noopener noreferrer" -->
+            <a
+              href="#"
+              class="project-card fade-in"
+              aria-label="Project Three"
+            >
+              <div class="project-image">
+                <div class="project-overlay" aria-hidden="true">
+                  <span class="project-overlay-text">Visit site →</span>
+                </div>
+              </div>
+              <h3 class="project-title">Project Three</h3>
+              <p class="project-desc">Placeholder description — replace with project copy.</p>
+            </a>
+
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- ==================== Skills ==================== -->
+        <section class="section skills-section" id="skills" aria-label="Skills and services">
+          <p class="section-label">Skills</p>
+          <h2 class="section-heading fade-in">What we do</h2>
+          <div class="skills-grid">
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: desktop + mobile screens representing responsive design -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="1" y="5" width="21" height="15" rx="1.5" stroke="#5F6F2F" stroke-width="1.5"/>
+                <line x1="8" y1="20" x2="15" y2="20" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="11.5" y1="20" x2="11.5" y2="23" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="24" y="13" width="7" height="12" rx="1" stroke="#5F6F2F" stroke-width="1.5"/>
+                <line x1="24" y1="22" x2="31" y2="22" stroke="#5F6F2F" stroke-width="1" stroke-linecap="round"/>
+              </svg>
+              <h3 class="skill-title">Responsive Design</h3>
+              <p class="skill-desc">Pixel-perfect layouts that adapt to every screen size.</p>
+              <hr class="skill-divider" />
+            </div>
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: lightning bolt representing speed and performance -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <polyline points="20,2 11,18 17,18 12,30 21,14 15,14 20,2" stroke="#5F6F2F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+              </svg>
+              <h3 class="skill-title">Fast Performance</h3>
+              <p class="skill-desc">Optimized code and assets for sub-second load times.</p>
+              <hr class="skill-divider" />
+            </div>
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: circular arrow representing motion and animation -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M27 16A11 11 0 1 1 20.5 6.5" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+                <polyline points="22,3 21,7 17,6" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3 class="skill-title">Custom Animations</h3>
+              <p class="skill-desc">Smooth, purposeful motion that enhances user experience.</p>
+              <hr class="skill-divider" />
+            </div>
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: magnifying glass representing search and SEO -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="13" cy="13" r="9" stroke="#5F6F2F" stroke-width="1.5"/>
+                <line x1="19.5" y1="19.5" x2="29" y2="29" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <h3 class="skill-title">SEO Foundations</h3>
+              <p class="skill-desc">Semantic markup and metadata done right from day one.</p>
+              <hr class="skill-divider" />
+            </div>
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: three stacked bars representing layered technologies -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="4" y="5" width="24" height="6" rx="1.5" stroke="#5F6F2F" stroke-width="1.5"/>
+                <rect x="4" y="13" width="24" height="6" rx="1.5" stroke="#5F6F2F" stroke-width="1.5"/>
+                <rect x="4" y="21" width="24" height="6" rx="1.5" stroke="#5F6F2F" stroke-width="1.5"/>
+              </svg>
+              <h3 class="skill-title">Modern Stack</h3>
+              <p class="skill-desc">HTML, CSS, JavaScript with frameworks where it counts.</p>
+              <hr class="skill-divider" />
+            </div>
+
+            <div class="skill-tile fade-in">
+              <!-- Icon: two-way cycle arrows representing continuous support -->
+              <svg class="skill-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M4 16a12 12 0 0 0 20.4 8.6" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M28 16A12 12 0 0 0 7.6 7.4" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round"/>
+                <polyline points="28,10 28,16 22,16" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="4,22 4,16 10,16" stroke="#5F6F2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3 class="skill-title">Ongoing Support</h3>
+              <p class="skill-desc">Post-launch maintenance, updates, and iteration.</p>
+              <hr class="skill-divider" />
+            </div>
+
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- ==================== Contact ==================== -->
+        <section class="section contact-section fade-in" id="contact" aria-label="Contact">
+          <p class="section-label">Contact</p>
+          <h2 class="section-heading contact-heading">Let's build something</h2>
+          <p class="contact-sub">Reach out and let's discuss your project.</p>
+          <div class="contact-buttons">
+            <!-- TODO: replace href with actual mailto: link, e.g. mailto:mishnan@example.com -->
+            <a href="#" class="contact-btn">Email</a>
+            <!-- TODO: replace href with actual LinkedIn profile URL -->
+            <a href="#" class="contact-btn">LinkedIn</a>
+            <!-- TODO: replace href with actual Twitter/X profile URL -->
+            <a href="#" class="contact-btn">Twitter</a>
+          </div>
+          <!-- TODO: replace mailto:# with actual email address, e.g. mailto:mishnan@example.com -->
+          <a href="mailto:#" class="contact-cta">Get in touch</a>
+        </section>
+
+      </main>
+
+      <!-- ==================== Footer ==================== -->
+      <footer class="footer">
+        <hr class="divider" />
+        <div class="footer-inner">
+          <span class="footer-copy">© 2026 Mishnan Basheer.</span>
+          <a href="#" class="footer-top">Back to top</a>
+        </div>
+      </footer>
+
+    </div><!-- /.page-card -->
+  </div><!-- /.page-outer -->
+
+  <script src="script.js"></script>
+</body>
+</html>
